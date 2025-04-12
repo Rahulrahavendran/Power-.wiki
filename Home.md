@@ -1,4 +1,3 @@
-
 # HEADING 1
 
 | COL1 | COL2 | COL3 |
